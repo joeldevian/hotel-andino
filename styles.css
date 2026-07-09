@@ -131,6 +131,33 @@ img {
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
 }
 
+.room-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.room-image {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+.room-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.room-btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
 .highlight-card ul {
   padding-left: 18px;
   margin: 0;

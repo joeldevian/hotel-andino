@@ -3,16 +3,22 @@ const rooms = [
     title: 'Hab. Deluxe',
     description: 'Amplias habitaciones con balcón privado, cama king size y vista al valle.',
     price: 'Desde $180 / noche',
+    image:
+      'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=300&q=80',
   },
   {
     title: 'Suite Familiar',
     description: 'Ideal para viajes con niños, con sala de estar y dos habitaciones separadas.',
     price: 'Desde $240 / noche',
+    image:
+      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=300&q=80',
   },
   {
     title: 'Suite Romance',
     description: 'Ambiente íntimo con jacuzzi, decoración elegante y cenas especiales.',
     price: 'Desde $260 / noche',
+    image:
+      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=300&q=80',
   },
 ];
 
@@ -89,10 +95,16 @@ export default function HomePage() {
         </div>
         <div className="cards">
           {rooms.map((room) => (
-            <article key={room.title} className="card">
-              <h3>{room.title}</h3>
-              <p>{room.description}</p>
-              <span>{room.price}</span>
+            <article key={room.title} className="card room-card">
+              <img className="room-image" src={room.image} alt={room.title} />
+              <div className="room-content">
+                <h3>{room.title}</h3>
+                <p>{room.description}</p>
+                <span>{room.price}</span>
+              </div>
+              <a className="btn btn-primary room-btn" href="#contacto">
+                Reservar
+              </a>
             </article>
           ))}
         </div>
