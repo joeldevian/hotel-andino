@@ -124,8 +124,48 @@ export default function HomePage() {
         </a>
       </section>
 
-      <footer>
-        <p>© 2026 Hotel Andino. Todos los derechos reservados.</p>
+      <footer className="site-footer">
+        <div className="footer-grid">
+          <div className="footer-column">
+            <h3>Hotel Andino</h3>
+            <p>
+              Un refugio de tranquilidad en plena naturaleza, diseñado para ofrecer comodidad,
+              hospitalidad y experiencias memorables.
+            </p>
+          </div>
+
+          <div className="footer-column">
+            <h4>Navegación</h4>
+            <ul className="footer-list">
+              <li><a href="#">Inicio</a></li>
+              <li><a href="#habitaciones">Habitaciones</a></li>
+              <li><a href="#servicios">Servicios</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-column">
+            <h4>Atención al cliente</h4>
+            <ul className="footer-list">
+              <li><a href="mailto:reclamaciones@hotelandino.com">Libro de reclamaciones</a></li>
+              <li><a href="mailto:reservas@hotelandino.com">Reservas</a></li>
+              <li><a href="tel:+51999999999">+51 999 999 999</a></li>
+            </ul>
+          </div>
+
+          <div className="footer-column">
+            <h4>Información de la empresa</h4>
+            <ul className="footer-list">
+              <li>Av. Principal 123, Cusco</li>
+              <li>Perú</li>
+              <li>info@hotelandino.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <p>© 2026 Hotel Andino. Todos los derechos reservados.</p>
+        </div>
       </footer>
     </main>
   );
